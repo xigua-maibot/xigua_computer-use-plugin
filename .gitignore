@@ -1,0 +1,11 @@
+# 运行时生成的配置
+/config.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 本地工作目录与系统文件
+.workbuddy/
+.DS_Store

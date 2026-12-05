@@ -1,0 +1,60 @@
+{
+  "manifest_version": 2,
+  "version": "1.0.2",
+  "name": "Computer Use 能力插件",
+  "description": "让 MaiBot 拥有 Computer Use 能力：执行命令、读写工作空间文件、控制鼠标键盘、截图并发送到聊天",
+  "author": {
+    "name": "xigua",
+    "url": "https://github.com/MaiM-with-u"
+  },
+  "license": "GPL-v3.0-or-later",
+  "urls": {
+    "repository": "https://github.com/MaiM-with-u/maibot",
+    "homepage": "https://github.com/MaiM-with-u/maibot",
+    "documentation": "https://github.com/MaiM-with-u/maibot",
+    "issues": "https://github.com/MaiM-with-u/maibot/issues"
+  },
+  "changelog": "CHANGELOG.md",
+  "host_application": {
+    "min_version": "1.3.0",
+    "max_version": "1.3.99"
+  },
+  "sdk": {
+    "min_version": "2.0.0",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [
+    {
+      "type": "python_package",
+      "name": "pyautogui",
+      "version_spec": ">=0.9.54"
+    },
+    {
+      "type": "python_package",
+      "name": "pillow",
+      "version_spec": ">=10.0.0"
+    }
+  ],
+  "display": {
+    "icon": {
+      "type": "lucide",
+      "value": "monitor",
+      "fallback": "monitor",
+      "background": "#1C272C"
+    }
+  },
+  "capabilities": [
+    "send.text",
+    "send.image",
+    "send.hybrid",
+    "config.get"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "locales_path": "_locales",
+    "supported_locales": [
+      "zh-CN"
+    ]
+  },
+  "id": "xigua.computer-use-plugin"
+}
